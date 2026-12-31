@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
+  "versionCode": 27,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b26/CrunchyBox.apk",
-  "sha256": "dadb482fdb5bd44a70a5d7b8ae056f5025f5cdb125f7a8e72d0abdb5ba9bae44",
-  "changelog": "Multi-provider streaming: Direct Blakite & Shonen, AnimeSky Hindi, 11 verified cloud servers (VidNest, VidLink, VidSrc.su, VidRock, VidCore, VidZee, VidFast, 2Embed, CineSrc, AutoEmbed, NontonGo), Cinemeta/IMDb search & ID resolver, Server switcher drawer, latency health ranking, WebView ad-blocker & SingleFlight retry race fix.",
+  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b27/CrunchyBox.apk",
+  "sha256": "917383aa301593da15c9ecb5e6115540a790de094f55125d59cbaf603c1519bc",
+  "changelog": "100% native CrunchyBox player: removes third-party WebView UI and the Direct unavailable pill, extracts HLS/MP4/DASH silently in the background, forwards exact stream headers, auto-fails over on error, and uses clean anonymous Server 1/2/3 labels with zero provider names.",
   "forceUpdate": false
 }
