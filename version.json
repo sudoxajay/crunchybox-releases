@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
+  "versionCode": 25,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b24/CrunchyBox.apk",
-  "sha256": "266bdfe09b6afedf5024d1272afd8f5ac27b873728d4e3324b88543ae933b103",
-  "changelog": "New remastered golden CrunchyBox app icon.",
+  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b25/CrunchyBox.apk",
+  "sha256": "5462f8a8c3694a37bbe380ff186c132b4be1f682374759c87fcf8dbd7266dace",
+  "changelog": "Fixed player error overlay & retry, accurate missing-episode messages, and faster shared image caching.",
   "forceUpdate": false
 }
