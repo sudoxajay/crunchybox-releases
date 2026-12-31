@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
+  "versionCode": 28,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b27/CrunchyBox.apk",
-  "sha256": "917383aa301593da15c9ecb5e6115540a790de094f55125d59cbaf603c1519bc",
-  "changelog": "100% native CrunchyBox player: removes third-party WebView UI and the Direct unavailable pill, extracts HLS/MP4/DASH silently in the background, forwards exact stream headers, auto-fails over on error, and uses clean anonymous Server 1/2/3 labels with zero provider names.",
+  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b28/CrunchyBox.apk",
+  "sha256": "a5c3bb6f1508f026265711d572cc3770fc0af3b5901eb844f00fb0581036206f",
+  "changelog": "Major speed upgrade: Web-first MovieBox fast path, preferred host + 2-host cap, OkHttp 12/host concurrency, 2-way parallel headless extraction with 5-min cache & heavy subresource blocking, fast ExoPlayer buffers (0.9s start / 1.8s recover), chunkless HLS prep, and 720p H.264 default for inline playback.",
   "forceUpdate": false
 }
