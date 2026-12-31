@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
+  "versionCode": 23,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b22/CrunchyBox.apk",
-  "sha256": "34785e2c91744639869ca0b86a8f9eb12a5302343bbf2b76714862da5c877be7",
-  "changelog": "CrunchyBox v1.0.0 \u2014 R8 optimized release + live in-app updates, real audio availability, native shonen HLS, Watch History & My List pages.",
+  "apkUrl": "https://github.com/sudoxajay/crunchybox-releases/releases/download/v1.0.0-b23/CrunchyBox.apk",
+  "sha256": "5b0c4f678d1533fb604dd13df9915ec9fed79e07b42830302aae8ed759cc249a",
+  "changelog": "Network reliability, stale-cache offline banner, API deadlines & Retry-After, cancellable update downloads, image placeholders & accessibility fixes.",
   "forceUpdate": false
 }
